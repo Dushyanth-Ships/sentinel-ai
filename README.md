@@ -1,5 +1,7 @@
 # Sentinel
 
+**[Download Deck (PDF)](Dushyanth_Sentinel_AI_Car_Assistant_Deck.pdf)**
+
 **A privacy-first in-car AI assistant.**
 
 In-car AI assistants have a fundamental tension: to be useful, they need access to your location, contacts, calendar, and driving patterns. To be trustworthy, none of that should leave your vehicle. Most products resolve this tension by choosing usefulness and hoping users don't read the privacy policy. Sentinel resolves it by designing privacy as the primary constraint — not a feature added at the end.
